@@ -1,0 +1,45 @@
+PERLUCIDA: TERMS AND PRIVACY
+
+Version 0.1, December 2026
+
+USING IT
+
+Perlucida is free, at home and at work. You may share the installer as long as it is
+unchanged and free of charge. Please do not sell it, change it, or offer it under
+another name.
+
+WHAT IT DOES TO YOUR PC
+
+While it runs, Perlucida hides the Windows taskbar and takes over the Windows key,
+Alt+Tab, the way windows are minimized, and the notification pop-ups. When you quit it,
+Windows works as before. It is installed for your account only and never asks for
+administrator rights itself.
+
+PRIVACY
+
+Perlucida has no account, no advertising and no usage tracking. Nothing about you, your
+files, your windows or your notifications is sent anywhere.
+
+To show them, it reads the names of your apps and windows, recently used files, the
+files in your Downloads folder, nearby Wi-Fi networks and Bluetooth devices, how many
+unread messages your apps report and, if you allow it, your notifications. The search
+finds your files by name with the index that Windows keeps. Its settings, your pinned
+apps and how often you open an app are kept in its own folder on this PC and are deleted
+when you uninstall it.
+
+Shortly after it starts, then once a day, and when you open its update page, it asks
+GitHub whether there is a newer version. As with any website, GitHub sees your IP
+address and that the request came from Perlucida. You can switch this off in the
+settings. An update is only downloaded and installed when you click it.
+
+NO WARRANTY
+
+Perlucida is an early version and comes as it is, without any warranty. As far as the
+law allows, the developer is not liable for damage that comes from using it.
+
+NAMES
+
+Perlucida is an independent project by Sina Neni. It has no connection with Microsoft or
+Apple. Windows and macOS are trademarks of their owners.
+
+Copyright (c) 2026 Sina Neni. All rights reserved.
