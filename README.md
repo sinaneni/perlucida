@@ -23,7 +23,7 @@ While it runs, the Windows taskbar is hidden. When you quit Perlucida, Windows w
 
 ## Good to know
 
-- This is version 0.1, an early one.
+- This is an early version.
 - The installer is not signed yet, so Windows SmartScreen may warn about an unknown publisher. The SHA-256 of the file stands beside it on the release page:
 
   ```powershell
